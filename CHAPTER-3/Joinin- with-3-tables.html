@@ -1,0 +1,47 @@
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Data</title>
+</head>
+
+<body>
+    <code>
+        <h2><span style="color: blue;">SQL</span>Code</h2>
+        <h2>
+            SELECT a.article_title, u.user_name, c.comment_content <br>
+            FROM article a <br>
+            INNER JOIN user u ON a.user_id = u.user_id <br>
+            INNER JOIN comment c ON a.article_id = c.article_id; <br>
+        </h2>
+        <hr>
+    </code>
+
+    <table border=1>
+        <tr>
+            <td bgcolor=silver class='medium'>article_title</td>
+            <td bgcolor=silver class='medium'>user_name</td>
+            <td bgcolor=silver class='medium'>comment_content</td>
+        </tr>
+
+        <tr>
+            <td class='normal' valign='top'>Apprendre SQL</td>
+            <td class='normal' valign='top'>soulayman</td>
+            <td class='normal' valign='top'>Super article, merci !</td>
+        </tr>
+
+        <tr>
+            <td class='normal' valign='top'>Relational Databases</td>
+            <td class='normal' valign='top'>Sarah_Connor</td>
+            <td class='normal' valign='top'>Very clear explanation!</td>
+        </tr>
+
+        <tr>
+            <td class='normal' valign='top'>Apprendre SQL</td>
+            <td class='normal' valign='top'>soulayman</td>
+            <td class='normal' valign='top'>I love SQL too!</td>
+        </tr>
+    </table>
+</body>
+
+</html>
