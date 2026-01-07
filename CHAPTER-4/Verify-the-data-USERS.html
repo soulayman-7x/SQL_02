@@ -1,0 +1,83 @@
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Data</title>
+</head>
+
+<body>
+
+    <code>
+        <h2><span style="color: blue;">SQL</span>Code</h2>
+        <h2>
+            <small style="color: blueviolet;">Step 1:</small> <br>
+            INSERT INTO user (user_name, user_email, user_password) <br>
+            VALUES ('Alice', 'alice@test.com', '1234');<br>
+        </h2>
+
+        <h2>
+            <small style="color: blueviolet;">Step 2:</small> <br>
+            INNER JOIN user u ON a.user_id = u.user_id; <br>
+            VALUES <br>
+                ('Bob', 'bob@test.com', 'passbob'), <br>
+                ('Charlie', 'charlie@test.com', 'passcharlie');<br>
+        </h2>
+            <h2>
+            <small style="color: blueviolet;">Step 3:</small> <br>
+                SELECT * FROM user;
+            </h2>
+        <hr>
+    </code>
+    <table border=1>
+        <tr>
+            <td bgcolor=silver class='medium'>user_id</td>
+            <td bgcolor=silver class='medium'>user_name</td>
+            <td bgcolor=silver class='medium'>user_email</td>
+            <td bgcolor=silver class='medium'>user_password</td>
+        </tr>
+
+        <tr>
+            <td class='normal' valign='top'>1</td>
+            <td class='normal' valign='top'>soulayman</td>
+            <td class='normal' valign='top'>soulayman@gmail.com</td>
+            <td class='normal' valign='top'>sou010110</td>
+        </tr>
+
+        <tr>
+            <td class='normal' valign='top'>2</td>
+            <td class='normal' valign='top'>John_Doe</td>
+            <td class='normal' valign='top'>john@example.com</td>
+            <td class='normal' valign='top'>securePass123</td>
+        </tr>
+
+        <tr>
+            <td class='normal' valign='top'>3</td>
+            <td class='normal' valign='top'>Sarah_Connor</td>
+            <td class='normal' valign='top'>sarah.c@gmail.com</td>
+            <td class='normal' valign='top'>terminator2025</td>
+        </tr>
+
+        <tr>
+            <td class='normal' valign='top'>4</td>
+            <td class='normal' valign='top'>Alice</td>
+            <td class='normal' valign='top'>alice@test.com</td>
+            <td class='normal' valign='top'>1234</td>
+        </tr>
+
+        <tr>
+            <td class='normal' valign='top'>5</td>
+            <td class='normal' valign='top'>Bob</td>
+            <td class='normal' valign='top'>bob@test.com</td>
+            <td class='normal' valign='top'>passbob</td>
+        </tr>
+
+        <tr>
+            <td class='normal' valign='top'>6</td>
+            <td class='normal' valign='top'>Charlie</td>
+            <td class='normal' valign='top'>charlie@test.com</td>
+            <td class='normal' valign='top'>passcharlie</td>
+        </tr>
+    </table>
+</body>
+
+</html>
