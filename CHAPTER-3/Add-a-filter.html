@@ -1,0 +1,36 @@
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Data</title>
+</head>
+
+<body>
+
+    <code>
+        <h2><span style="color: blue;">SQL</span>Code</h2>
+        <h2>
+            SELECT a.article_title, a.article_date_pub, u.user_name <br>
+            FROM article a<br>
+            INNER JOIN user u ON a.user_id = u.user_id<br>
+            WHERE u.user_name = 'soulayman'; <br>
+        </h2>
+        <hr>
+    </code>
+
+    <table border=1>
+        <tr>
+            <td bgcolor=silver class='medium'>article_title</td>
+            <td bgcolor=silver class='medium'>article_date_pub</td>
+            <td bgcolor=silver class='medium'>user_name</td>
+        </tr>
+
+        <tr>
+            <td class='normal' valign='top'>Apprendre SQL</td>
+            <td class='normal' valign='top'>2026-01-02 11:11:13</td>
+            <td class='normal' valign='top'>soulayman</td>
+        </tr>
+    </table>
+</body>
+
+</html>
